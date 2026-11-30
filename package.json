@@ -1,0 +1,25 @@
+{
+  "name": "cod-reducere-lensa",
+  "version": "1.0.0",
+  "description": "O colectie de coduri de reducere Lensa",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "cod reducere",
+    "voucher",
+    "cupon",
+    "cod promotional",
+    "lensa",
+    "reduceri",
+    "Cuponoman"
+  ],
+  "author": "Cuponoman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cuponoman/cod-reducere-lensa.git"
+  },
+  "homepage": "https://cuponoman.ro/magazin/lensa"
+}

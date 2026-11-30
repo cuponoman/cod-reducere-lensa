@@ -33,4 +33,4 @@ Raspunsul este static, definit chiar in pachet, deci poate fi citit si la build 
 
 Creat pentru teste de integrare, demo-uri si prototipuri, insa datele pot fi folosite liber.
 
-Mai multe oferte gasesti la [https://cuponoman.ro/magazin/lensa](https://cuponoman.ro/magazin/lensa)...
+Cuvinte cheie: cod promotional, cod reducere, voucher, [cupon Lensa](https://cuponoman.ro/magazin/lensa) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
